@@ -14,7 +14,7 @@ Single Thread/Multi-thread shows the number of seconds it takes to do a 5000x500
 | Language                                                       | Single Thread   | Multi-Thread | Simd | Multi-Thread + Simd |
 | :------------------------------------------------------------- | ---------------:| -----------: | ----:| ------------------: |
 | [Awk](https://github.com/jesper-olsen/mandelbrot-awk)          |           146.3 |              |      |                     |
-| **[C](https://github.com/jesper-olsen/mandelbrot-c)**              |             3.6 |          0.6 |  0.7 |               0.2   |
+| **[C](https://github.com/jesper-olsen/mandelbrot-c)**          |             3.6 |          0.6 |  0.7 |               0.2   |
 | [C++](https://github.com/jesper-olsen/mandelbrot-cpp)          |             3.7 |          0.6 |  0.7 |               0.2   |
 | [Erlang](https://github.com/jesper-olsen/mandelbrot_erl)       |            35.6 |          8.3 |      |                     |
 | [Fortran](https://github.com/jesper-olsen/mandelbrot-f)        |             4.5 |              |      |                     |
@@ -23,7 +23,7 @@ Single Thread/Multi-thread shows the number of seconds it takes to do a 5000x500
 | [Java](https://github.com/jesper-olsen/mandelbrot-java)        |             3.9 |          0.8 |  1.4 |               0.5   |
 | [Lean](https://github.com/jesper-olsen/mandelbrot-lean)        |             4.0 |              |      |                     |
 | [Lua](https://github.com/jesper-olsen/mandelbrot-lua)          |            33.2 |              |      |                     |
-| [Mojo](https://github.com/jesper-olsen/mandelbrot-mojo)        |             3.8 |          1.2 |  0.7 |               0.4   |
+| [Mojo](https://github.com/jesper-olsen/mandelbrot-mojo)        |             3.8 |          1.1 |  0.6 |               0.2   |
 | [Odin](https://github.com/jesper-olsen/mandelbrot-odin)        |             4.4 |              |      |                     |
 | [Py](https://github.com/jesper-olsen/mandelbrot-py)            |     (pure) 93.3 | (jax)    5.9 |      |                     |
 | [R](https://github.com/jesper-olsen/mandelbrot-R)              |           335.0 |              |      |                     |
